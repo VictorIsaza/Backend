@@ -1,0 +1,14 @@
+export class saludDTO{
+Tipo_de_sangre: String;
+Alergias: String;
+tiene_alguna_enfermedad: String;
+OBSERVACIONES_GENERALES: String;
+DISCAPACIDAD_DIAGNOSTICADA: String;
+CAUSA_DISCAPACIDAD: String;
+DISCAPACIDAD_VISUAL: String;
+DISCAPACIDAD_AUDITIVA: String;
+DISCAPACIDAD_FISICA: String;
+DISCAPACIDAD_COGNITIVA: String;
+PROBLEMAS_EMOCIONALES: String;
+OTROSPROBLEMAS: String
+}

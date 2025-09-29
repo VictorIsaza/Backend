@@ -1,0 +1,43 @@
+import mongoose from "mongoose";
+
+export const ViviendaSchema = new mongoose.Schema({
+Direccion: String,
+Con_que_cocinan: String,
+tipo_de_construccion: String,
+Tiene_sanitario: String,
+Tienen_puerta: String,
+Agua_potable_o_del_rio: String,
+tienen_meson: String,
+tiene_cama: String,
+Gas: String,
+leña: String,
+control_basura: String,
+numero_habitantes: String,
+posee_Lavaplatos: String,
+electrificacion: String,
+Estado_pared: String,
+cieloRaso: String,
+estado_cieloRaso: String,
+Techo: String,
+})
+
+export interface IVivienda extends mongoose.Document {
+Direccion: string,
+Con_que_cocinan: string,
+tipo_de_construccion: string,
+Tiene_sanitario: string,
+Tienen_puerta: string,
+Agua_potable_o_del_rio: string,
+tienen_meson: string,
+tiene_cama: string,
+Gas: string,
+leña: string,
+control_basura: string,
+numero_habitantes: string,
+posee_Lavaplatos: string,
+electrificacion: string,
+Estado_pared: string,
+cieloRaso: string,
+estado_cieloRaso: string,
+Techo: string,
+}
